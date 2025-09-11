@@ -1,0 +1,33 @@
+﻿@model PRELIM_LAB2_BSIT_31A3_RachelleAnne_Lucban.Models.HomeViewModel 
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+
+    <h2>Book Information</h2>
+    @if (Model.Book != null)
+    {
+        <p><strong>Title:</strong> @Model.Book.Title</p>
+        <p><strong>Author:</strong> @Model.Book.Author</p>
+        <p><strong>ID:</strong> @Model.Book.Id</p>
+    }
+    else
+    {
+        <p>No book information available.</p>
+    }
+
+    <hr />
+
+    <h2>Customer Information</h2>
+    @if (Model.Customer != null)
+    {
+        <p><strong>Full Name:</strong> @Model.Customer.FullName</p>
+        <p><strong>Email:</strong> @Model.Customer.Email</p>
+    }
+    else
+    {
+        <p>No customer information available.</p>
+    }
+</div>
